@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Racing Cars - Scroll Parallax</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #111;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    .top-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #222;
+      text-align: center;
+      padding: 20px 0;
+      z-index: 10;
+      transition: background-color 0.5s ease;
+    }
+
+
+    #progressBar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 5px;
+      background: #ff0000;
+      width: 0%;
+      z-index: 20;
+      transition: width 0.1s;
+    }
+
+    .parallax {
+      height: 100vh;
+      background-attachment: fixed;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.2);
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .overlay p {
+      max-width: 800px;        
+      margin: 10px auto;       
+      text-align: center;      
+      line-height: 1.6;      
+  }
+
+
+    .overlay h2 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    main {
+      padding: 100px 20px;
+      background-color: #222;
+      text-align: center;
+    }
+
+    main h2 {
+      margin-bottom: 30px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    main p {
+      max-width: 800px;
+      margin: 0 auto 20px;
+      text-align: justify;
+    }
+
+  
+    .btn-container {
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 12px 24px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: all 0.3s;
+      background-color: #e74c3c;
+      color: white;
+
+    }
+
+    button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 15px #fff;
+    }
+
+  
+    #parallax1 {
+      background-image: url('https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1600&q=80');
+    }
+
+    #parallax2 {
+      background-image: url('https://images.unsplash.com/photo-1517142089942-ba376ce32a0e?auto=format&fit=crop&w=1600&q=80');
+    }
+
+    #parallax3 {
+      background-image: url('https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1600&q=80');
+    }
+
+  </style>
+</head>
+<body>
+
+  
+  <div id="progressBar"></div>
+
+  <div class="top-header" id="topHeader">
+    <h1>Racing Cars – Scroll Parallax</h1>
+  </div>
+
+  <div id="parallax1" class="parallax">
+    <div class="overlay">
+      <h2>Speed</h2>
+      <p>Scroll down to see more cars.</p>
+      <div class="btn-container">
+        <button class="btn" id="confettiBtn">🎉 Start Effect</button>
+      </div>
+    </div>
+  </div>
+
+  
+  <main>
+    <h2>Automotive World </h2>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Animi error tempora, at aliquid illo iste! Minus quas modi nobis ipsam harum. Aliquam ipsa quae ab eligendi, ea necessitatibus rem libero!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente incidunt voluptatem mollitia nulla unde rerum facilis reprehenderit laudantium hic sit consequuntur officia, cum quod optio neque iste, praesentium quasi tempore.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam vero et unde, enim modi, facere esse iusto perferendis ipsam quos quibusdam corporis. Inventore quasi harum magni excepturi eligendi accusamus placeat.</p>
+  </main>
+
+  
+  <div id="parallax2" class="parallax">
+    <div class="overlay">
+      <h2>Power</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente incidunt voluptatem mollitia nulla unde rerum facilis reprehenderit laudantium hic sit consequuntur officia, cum quod optio neque iste, praesentium quasi tempore.</p>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam vero et unde, enim modi, facere esse iusto perferendis ipsam quos quibusdam corporis. Inventore quasi harum magni excepturi eligendi accusamus placeat.</p>
+      <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore, expedita ducimus! Nobis temporibus doloremque cupiditate cumque aliquid nihil incidunt, accusamus porro magnam ratione veniam soluta tenetur. Asperiores cumque exercitationem illo!</p>
+    </div>
+  </div>
+
+  
+  <div id="parallax3" class="parallax">
+    <div class="overlay">
+      <h2>Future</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente incidunt voluptatem mollitia nulla unde rerum facilis reprehenderit laudantium hic sit consequuntur officia, cum quod optio neque iste, praesentium quasi tempore.</p>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam vero et unde, enim modi, facere esse iusto perferendis ipsam quos quibusdam corporis. Inventore quasi harum magni excepturi eligendi accusamus placeat.</p>
+      <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Accusantium unde nesciunt pariatur, dolores necessitatibus culpa saepe non quisquam sit, maxime vel, at adipisci ad. Corporis perferendis necessitatibus exercitationem quis dolores!</p>
+    </div>
+  </div>
+
+  <script>
+    
+    const header = document.getElementById('topHeader');
+    const progressBar = document.getElementById('progressBar');
+
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY;
+      const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const scrollPercent = (scrollY / scrollHeight) * 100;
+
+      
+      progressBar.style.width = scrollPercent + '%';
+
+      
+      if (scrollY < 200) {
+        header.style.backgroundColor = '#222';
+      } else if (scrollY < 800) {
+        header.style.backgroundColor = '#e74c3c'; 
+      } else if (scrollY < 1500) {
+        header.style.backgroundColor = '#3498db';
+      } else {
+        header.style.backgroundColor = '#27ae60'; 
+      }
+    });
+
+    
+    function createConfetti() {
+      for (let i = 0; i < 150; i++) {
+        const confetti = document.createElement('div');
+        confetti.style.position = 'fixed';
+        confetti.style.top = Math.random() * window.innerHeight + 'px';
+        confetti.style.left = Math.random() * window.innerWidth + 'px';
+        confetti.style.width = '8px';
+        confetti.style.height = '8px';
+        confetti.style.backgroundColor = `hsl(${Math.random() * 360}, 100%, 50%)`;
+        confetti.style.borderRadius = '50%';
+        confetti.style.opacity = '0.9';
+        confetti.style.zIndex = '1000';
+        confetti.style.transition = 'transform 2s ease-out, opacity 2s';
+        document.body.appendChild(confetti);
+
+        
+        setTimeout(() => {
+          confetti.style.transform = `translateY(${window.innerHeight}px) rotate(${Math.random() * 720}deg)`;
+          confetti.style.opacity = '0';
+        }, 100);
+
+        
+        setTimeout(() => confetti.remove(), 2500);
+      }
+    }
+
+    document.getElementById('confettiBtn').addEventListener('click', createConfetti);
+  </script>
+
+</body>
+</html>
